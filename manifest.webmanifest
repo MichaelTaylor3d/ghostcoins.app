@@ -1,0 +1,16 @@
+{
+  "name": "GhostCoins — private XCH wallet",
+  "short_name": "GhostCoins",
+  "description": "Make XCH private, hold it as a Ghost Balance, and send it so the amount and recipient stay hidden — zero-knowledge, non-custodial, on Chia.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#08060f",
+  "theme_color": "#08060f",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}
